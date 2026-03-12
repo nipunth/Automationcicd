@@ -1,0 +1,91 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="5" passed="5" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-03-10T13:52:50 IST" name="Suite" finished-at="2026-03-10T13:54:01 IST" duration-ms="71403">
+    <groups>
+    </groups>
+    <test started-at="2026-03-10T13:52:50 IST" name="Submit Order Test" finished-at="2026-03-10T13:53:39 IST" duration-ms="48661">
+      <class name="nipunproject.SeleniumFrameworkDesign.SubmitOrderTest">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.SubmitOrderTest@28261e8e]" started-at="2026-03-10T13:52:51 IST" name="launchApplication" finished-at="2026-03-10T13:52:56 IST" duration-ms="5026" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:nipunproject.SeleniumFrameworkDesign.SubmitOrderTest@28261e8e]" started-at="2026-03-10T13:52:56 IST" name="submitOrder" data-provider="getData" finished-at="2026-03-10T13:53:11 IST" duration-ms="15573" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Nipun@123, email=thakurnipun9@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.SubmitOrderTest@28261e8e]" started-at="2026-03-10T13:53:11 IST" name="tearDown" finished-at="2026-03-10T13:53:12 IST" duration-ms="552" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.SubmitOrderTest@28261e8e]" started-at="2026-03-10T13:53:12 IST" name="launchApplication" finished-at="2026-03-10T13:53:17 IST" duration-ms="5157" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="submitOrder(java.util.HashMap)[pri:0, instance:nipunproject.SeleniumFrameworkDesign.SubmitOrderTest@28261e8e]" started-at="2026-03-10T13:53:17 IST" name="submitOrder" data-provider="getData" finished-at="2026-03-10T13:53:33 IST" duration-ms="15653" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{password=Nipun@123, email=thakurnipun8@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- submitOrder -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.SubmitOrderTest@28261e8e]" started-at="2026-03-10T13:53:33 IST" name="tearDown" finished-at="2026-03-10T13:53:33 IST" duration-ms="353" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.SubmitOrderTest@28261e8e]" started-at="2026-03-10T13:53:33 IST" name="launchApplication" finished-at="2026-03-10T13:53:37 IST" duration-ms="3949" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="orderHistoryTest()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.SubmitOrderTest@28261e8e]" started-at="2026-03-10T13:53:37 IST" name="orderHistoryTest" finished-at="2026-03-10T13:53:39 IST" depends-on-methods="nipunproject.SeleniumFrameworkDesign.SubmitOrderTest.submitOrder" duration-ms="1614" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- orderHistoryTest -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.SubmitOrderTest@28261e8e]" started-at="2026-03-10T13:53:39 IST" name="tearDown" finished-at="2026-03-10T13:53:39 IST" duration-ms="151" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- nipunproject.SeleniumFrameworkDesign.SubmitOrderTest -->
+    </test> <!-- Submit Order Test -->
+    <test started-at="2026-03-10T13:53:40 IST" name="Error Validation Test" finished-at="2026-03-10T13:54:01 IST" duration-ms="21768">
+      <class name="nipunproject.SeleniumFrameworkDesign.ErrorValidations">
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.ErrorValidations@3cce5371]" started-at="2026-03-10T13:53:40 IST" name="launchApplication" finished-at="2026-03-10T13:53:42 IST" duration-ms="2030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="LoginErrorValidation()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.ErrorValidations@3cce5371]" started-at="2026-03-10T13:53:42 IST" name="LoginErrorValidation" finished-at="2026-03-10T13:53:43 IST" duration-ms="1550" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- LoginErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.ErrorValidations@3cce5371]" started-at="2026-03-10T13:53:43 IST" name="tearDown" finished-at="2026-03-10T13:53:44 IST" duration-ms="266" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="launchApplication()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.ErrorValidations@3cce5371]" started-at="2026-03-10T13:53:44 IST" name="launchApplication" finished-at="2026-03-10T13:53:45 IST" duration-ms="1807" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- launchApplication -->
+        <test-method signature="productErrorValidation()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.ErrorValidations@3cce5371]" started-at="2026-03-10T13:53:45 IST" name="productErrorValidation" finished-at="2026-03-10T13:54:01 IST" duration-ms="15791" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- productErrorValidation -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:nipunproject.SeleniumFrameworkDesign.ErrorValidations@3cce5371]" started-at="2026-03-10T13:54:01 IST" name="tearDown" finished-at="2026-03-10T13:54:01 IST" duration-ms="320" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- nipunproject.SeleniumFrameworkDesign.ErrorValidations -->
+    </test> <!-- Error Validation Test -->
+  </suite> <!-- Suite -->
+</testng-results>
